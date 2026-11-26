@@ -10,6 +10,8 @@
 
 Исходный код отредактирован и адаптирован для работы со **схемАтор & платФорм** (Редактор **Theossr (Fyodor Abramov)**).
 
+Исходный код адаптированной версии: [Source](https://github.com/Theossr/GERBER_X3_0975_source).
+
 Другие версии программы и готовые сборки: [Releases](https://github.com/XRay3D/GERBER_X3/releases).
 
 ---
